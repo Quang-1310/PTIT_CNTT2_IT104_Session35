@@ -1,0 +1,39 @@
+.menu-container {
+  background-color: #081433;
+  color: white;
+  min-height: 100vh;
+  transition: width 0.3s ease;
+  overflow: hidden;
+}
+
+.menu-container.expanded {
+  width: 200px;
+}
+
+.menu-container.collapsed {
+  width: 60px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  padding: 10px;
+}
+
+.menu-icon {
+  font-size: 18px;
+}
+
+.menu-text {
+  margin-left: 10px;
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+.menu-container.collapsed .menu-text {
+  opacity: 0;
+}
